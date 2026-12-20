@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: hevo
+    description: "Raw jaffle shop tables loaded from MySQL by a Hevo pipeline"
+    database: SOLUTIONS_ENGINEERING_POC
+    schema: MYSQL_JAFFLE_SHOP
+    tables:
+      - name: raw_customers
+      - name: raw_orders
+      - name: raw_payments
