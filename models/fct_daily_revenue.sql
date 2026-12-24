@@ -24,4 +24,4 @@ select
     coalesce(sum(case when status not in ('returned', 'return_pending')
                       then amount end), 0) as net_revenue
 from joined
-group by order_date, status
+group by order_date
